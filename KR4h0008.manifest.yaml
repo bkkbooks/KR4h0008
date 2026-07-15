@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4h0008/v1
 canonical_location: https://kanripo.org/bkk/KR4h0008/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 篋中集
   date: '2015-08-25 00:30:51.064972'
@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR4h0008_000.yaml, hash: 'sha256:d1e913cf789cd4dfaba4cd297bdf893fabce258e3dbb625c8a84976703e0e295'}
-  - {seq: 1, filename: KR4h0008_001.yaml, hash: 'sha256:342ed6aa6cac1d63b66e176b7acc6c1efd7c0d8ecc50a5f2ece80c0371201fb0'}
+  - {seq: 0, filename: KR4h0008_000.yaml, hash: 'sha256:462fc03d65d1059620d967fcccdfb37b540f772264f72df24173b765b70cccc1'}
+  - {seq: 1, filename: KR4h0008_001.yaml, hash: 'sha256:86500dc1b4aeff65c090ea50c4c121bbeb77dfc676eefdfe9c38a8e8bfe9a425'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4h0008_000.markers.yaml, hash: 'sha256:004a3a7ca45011e9bbe2bdd5247c6ff570847b014ce8fed6ad0e3a8ea0edc17e'}
-  - {seq: 1, role: markers, filename: assets/KR4h0008_001.markers.yaml, hash: 'sha256:c9646c0d790bfa1943544ba4fc753990bc3c3080a6f2417c6dc3164ae35483d5'}
+  - {seq: 0, role: markers, filename: assets/KR4h0008_000.markers.yaml, hash: 'sha256:d68b8c132a48d3aedf1e20054b208251db398fec55836844ea8897b5d1b89f27'}
+  - {seq: 1, role: markers, filename: assets/KR4h0008_001.markers.yaml, hash: 'sha256:35a9ad6dd686414782dfb8a1b97a6781408124ef57cd38e97d87199cbe9500f1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -66,4 +66,7 @@ table_of_contents:
   label: 篋中集
   type: section
   level: 1
-hash: sha256:d19515f2fd25298a07b1ae8f50f2bd8a947bcddc96c908ebc0a5866c6c7e4b9c
+hash: sha256:4a18f47f78c9af65b66a437f4080b60c189cc10c8f494c05622b0cd5af8d2de2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
